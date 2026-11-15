@@ -1,0 +1,6 @@
+[package]
+name = "tools-sql-ds"
+version = "0.1.0"
+edition = "2021"
+description = "SigmaOS SQL Data Science query engine and schema inspector"
+license = "GPL-3.0-or-later"
