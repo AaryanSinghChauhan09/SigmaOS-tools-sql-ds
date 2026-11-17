@@ -3,7 +3,7 @@ name = "SigmaOS-tools-sql-ds"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "tools-sql-ds component"
+description = "tools sql ds component"
 upstream = []
 
 [contract]
