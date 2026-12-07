@@ -1,5 +1,4 @@
 /// SQL data science query builder with aggregation and window function support.
-use std::collections::HashMap;
 
 #[derive(Debug, Clone)]
 pub struct AggQuery {
