@@ -68,12 +68,7 @@ impl AggQuery {
             .iter()
             .map(|(alias, func, col)| format!("{}({}) AS {}", func.sql_name(), col, alias))
             .collect();
-        let select_cols: Vec<String> = self
-            .group_by
-            .iter()
-            .cloned()
-            .chain(agg_parts.into_iter())
-            .collect();
+        let select_cols: Vec<String> = self.group_by.iter().cloned().chain(agg_parts).collect();
         let mut q = format!("SELECT {} FROM {}", select_cols.join(", "), self.table);
         if !self.group_by.is_empty() {
             q.push_str(&format!(" GROUP BY {}", self.group_by.join(", ")));
