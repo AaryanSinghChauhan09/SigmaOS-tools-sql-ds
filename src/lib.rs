@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 /// SQL data science query builder with aggregation and window function support.
 
 #[derive(Debug, Clone)]

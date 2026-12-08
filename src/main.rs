@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-sql-ds — aggregate query builder CLI.
 //!
 //! Commands:
