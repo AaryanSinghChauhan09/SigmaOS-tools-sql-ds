@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-sql-ds-maintenance
-description: Maintain SigmaOS-tools-sql-ds (system): tools sql ds component
+description: "Maintain SigmaOS-tools-sql-ds (system): tools sql ds component"
 ---
 
 # SigmaOS-tools-sql-ds Maintenance & Parity Skill
