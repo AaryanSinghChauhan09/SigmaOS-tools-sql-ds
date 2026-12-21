@@ -3,7 +3,7 @@ name = "SigmaOS-tools-sql-ds"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools sql ds component"
+description = "SQL data science query builder with aggregation and window function support"
 upstream = []
 
 [contract]
