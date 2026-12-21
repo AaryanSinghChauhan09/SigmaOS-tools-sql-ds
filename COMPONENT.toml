@@ -7,7 +7,7 @@ description = "SQL data science query builder with aggregation and window functi
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-sql-ds", "sigmaos-tools-sql-ds"]
 depends_on = []
 
 [maturity]
