@@ -4,7 +4,7 @@ tools sql ds component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-sql-ds`, `sigmaos-tools-sql-ds`
 - **Maturity:** Implemented
 - **Language:** rust
 
