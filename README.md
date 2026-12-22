@@ -1,6 +1,6 @@
 # SigmaOS-tools-sql-ds
 
-- **Description:** tools sql ds component
+- **Description:** SQL data science query builder with aggregation and window function support
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~230 non-empty LOC
 - **Tests:** `tests/` present
